@@ -1,7 +1,7 @@
 **Sommaire**
 
 **[[Accueil|Home]]**  
-[[Réception|Réception]]
+1. [[Réception|Réception]]
 
 ------
 [[Instructions originelles|Instructions originelles]]
