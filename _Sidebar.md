@@ -1,6 +1,6 @@
 **Sommaire**
 
 **[[Accueil|Home]]**  
-1. [[Réception|Réception]]
+[[Réception|Réception]]
 ------
 [[Instructions originelles|Instructions originelles]]
