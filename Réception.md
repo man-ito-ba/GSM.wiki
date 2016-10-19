@@ -1,0 +1,3 @@
+# La fonction de réception
+
+Ce programme GSM est dépendant de la qualité du réseau disponible à l'emplacement du système. Le problème le plus récurrent avec le shield GSM d'arduino est que lors d'une perte de réseau, le programme gèle. Le modem reste parfois allumé (la diode _NET_ continuant de clignoter, ce qui indique que le modem continue de communiquer avec le réseau GSM), mais s'éteint parfois. Dans ce cas, il est possible de le rallumer en appuyant sur le bouton ON/OFF directement sur le shield, mais le programme, pour sa part, reste gelé.
