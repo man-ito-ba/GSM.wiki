@@ -5,3 +5,4 @@
 
 ------
 [[Instructions originelles|Instructions originelles]]
+[[Informations de base|Informations de base]]
