@@ -5,3 +5,5 @@ Le présent code utilise le [shield GSM 2](http://www.arduino.org/products/shiel
 
 Ce wiki détaille les différentes fonction du programme.
 
+Fonction de [[réception|Réception]].
+
