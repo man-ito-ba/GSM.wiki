@@ -1,6 +1,6 @@
 **Sommaire**
 
-**[[Accueil|Accueil]]**  
+**[[Home|Home]]**  
 1. **[[Réception|Réception]]**
 
 ------
