@@ -6,3 +6,9 @@ Le projet cherche à rendre possible la communication entre un opérateur d'une 
 > Se référer à la table des matière sur la droite pour avoir accès aux pages optionnelles, et à la liste ci-dessous pour les fonctions principales.
 
 1. Fonction de **[[réception|Réception]]**.
+
+```C
+void setup(){
+   pindMode(LED,OUTPUT);
+}
+```
